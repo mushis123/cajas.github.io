@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modelo de Caja - HTML & CSS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- ================================================================
+     PORTADA
+================================================================ -->
+<div id="portada">
+
+  <header>
+    <h1>📦 Modelo de Caja</h1>
+    <p>HTML &amp; CSS · Trabajo Práctico Completo</p>
+  </header>
+
+  <nav>
+    <a href="#ejercicio1">Ejercicio 1 · Tarjetas</a>
+    <a href="#ejercicio2">Ejercicio 2 · Caja de Contenido</a>
+    <a href="#ejercicio3">Ejercicio 3 · Estructura Web</a>
+  </nav>
+
+  <main>
+    <h2>📋 Descripción del Trabajo</h2>
+    <p>
+      Este trabajo demuestra el uso correcto del <strong>Modelo de Caja en CSS</strong>
+      aplicando las propiedades <code>margin</code>, <code>padding</code>, <code>border</code>
+      y <code>border-radius</code> con valores distintos en cada lado, tal como exige la
+      condición general obligatoria.
+    </p>
+    <table class="tabla-medidas">
+      <tr>
+        <th>Propiedad</th>
+        <th>Top</th>
+        <th>Right</th>
+        <th>Bottom</th>
+        <th>Left</th>
+      </tr>
+      <tr>
+        <td>margin</td>
+        <td>20px</td><td>30px</td><td>40px</td><td>50px</td>
+      </tr>
+      <tr>
+        <td>padding</td>
+        <td>10px</td><td>15px</td><td>20px</td><td>25px</td>
+      </tr>
+      <tr>
+        <td>border</td>
+        <td>2px solid rojo</td>
+        <td>4px dotted azul</td>
+        <td>6px double verde</td>
+        <td>3px dashed negro</td>
+      </tr>
+      <tr>
+        <td>border-radius</td>
+        <td>TL: 10px</td><td>TR: 20px</td><td>BR: 30px</td><td>BL: 40px</td>
+      </tr>
+    </table>
+  </main>
+
+  <footer>
+    <p>✏️ Estudiante: <strong>Ubher Amao Atauchi</strong> &nbsp;·&nbsp; Curso: Programacion Web &nbsp;·&nbsp; 2026</p>
+  </footer>
+
+</div><!-- /portada -->
+
+
+<!-- ================================================================
+     EJERCICIO 1 — TARJETAS
+================================================================ -->
+<div id="ejercicio1">
+  <h2 class="section-title" id="ej1-anchor">Ejercicio 1</h2>
+  <p class="section-subtitle">Tarjetas con &lt;section&gt; y &lt;article&gt; · margin, padding, border y border-radius distintos</p>
+
+  <div class="leyenda">
+    <span class="l-top">▲ border-top: 2px solid red</span>
+    <span class="l-right">▶ border-right: 4px dotted blue</span>
+    <span class="l-bottom">▼ border-bottom: 6px double green</span>
+    <span class="l-left">◀ border-left: 3px dashed black</span>
+  </div>
+
+  <section>
+
+    <article>
+      <h3>🌸 Tarjeta 1 — Diseño</h3>
+      <p>
+        El <span>modelo de caja</span> es el concepto fundamental que controla
+        cómo cada elemento ocupa espacio en la página.
+        Todo elemento HTML es una caja rectangular.
+      </p>
+    </article>
+
+    <article>
+      <h3>🌿 Tarjeta 2 — Desarrollo</h3>
+      <p>
+        El <span>padding</span> empuja el contenido hacia adentro,
+        mientras que el <span>margin</span> separa el elemento
+        de los demás. Ambos son esenciales para el layout.
+      </p>
+    </article>
+
+    <article>
+      <h3>🌊 Tarjeta 3 — Estilo</h3>
+      <p>
+        Los <span>bordes</span> enmarcan el elemento y pueden tener
+        estilos distintos en cada lado: solid, dotted, dashed y double.
+        El border-radius redondea las esquinas individualmente.
+      </p>
+    </article>
+
+  </section>
+</div><!-- /ejercicio1 -->
+
+
+<!-- ================================================================
+     EJERCICIO 2 — CAJA DE CONTENIDO
+================================================================ -->
+<div id="ejercicio2">
+  <h2 class="section-title" id="ej2-anchor">Ejercicio 2</h2>
+  <p class="section-subtitle">Caja de Contenido · &lt;main&gt; › &lt;section&gt; › &lt;article&gt; › &lt;div&gt;</p>
+
+  <main>
+    <section>
+      <article>
+        <h3>📄 Artículo Principal</h3>
+
+        <p>
+          El <strong>Modelo de Caja de CSS</strong> describe de qué modo el navegador
+          representa a cada elemento del documento como una caja rectangular. Cada caja
+          está compuesta por cuatro áreas bien diferenciadas que se apilan de adentro
+          hacia afuera: contenido, relleno (padding), borde (border) y margen (margin).
+        </p>
+
+        <p>
+          Comprender este modelo es indispensable para controlar el espaciado y la
+          disposición visual de los elementos. La propiedad <code>box-sizing</code>
+          permite alternar entre el modelo estándar —donde width y height miden solo
+          el contenido— y el modelo <em>border-box</em>, donde también incluyen
+          padding y border.
+        </p>
+
+        <!-- div contenedor adicional con medidas obligatorias -->
+        <div>
+          <p>
+            💡 <strong>Nota técnica:</strong> En este ejercicio se utilizan
+            <code>margin-top</code>, <code>margin-right</code>, <code>margin-bottom</code>
+            y <code>margin-left</code> de forma individual, como exige la condición
+            general del trabajo. Lo mismo aplica para padding, border y border-radius
+            en cada una de sus cuatro propiedades independientes.
+          </p>
+        </div>
+
+      </article>
+    </section>
+  </main>
+
+</div><!-- /ejercicio2 -->
+
+
+<!-- ================================================================
+     EJERCICIO 3 — ESTRUCTURA WEB
+================================================================ -->
+<div id="ejercicio3">
+  <h2 class="section-title" id="ej3-anchor">Ejercicio 3</h2>
+  <p class="section-subtitle">Estructura Web Completa · header · nav · main · section · article · aside · footer</p>
+
+  <div class="web-wrapper">
+
+    <header>
+      <h2>🌐 Mi Sitio Web · Encabezado</h2>
+    </header>
+
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Nosotros</a>
+      <a href="#">Servicios</a>
+      <a href="#">Contacto</a>
+    </nav>
+
+    <main>
+      <section>
+
+        <article>
+          <h3>📰 Contenido Principal</h3>
+          <p>
+            Aquí va el contenido más importante de la página. Puede incluir
+            texto, imágenes, tablas o cualquier otro elemento HTML. El article
+            ocupa la mayor parte del ancho disponible y tiene fondo verde claro
+            para diferenciarse visualmente del aside lateral.
+          </p>
+          <p>
+            Las medidas obligatorias se aplican a este bloque de manera exacta:
+            margin 20/30/40/50, padding 10/15/20/25, bordes distintos en cada
+            lado y border-radius con las cuatro esquinas diferentes.
+          </p>
+        </article>
+
+        <aside>
+          <h3>📌 Barra Lateral</h3>
+          <p>
+            Contenido secundario: categorías, enlaces relacionados,
+            widgets de redes sociales o publicidad. El aside complementa
+            al article principal y aplica las mismas reglas del modelo de caja.
+          </p>
+        </aside>
+
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 · <strong>Ubher Amao Atauchi</strong> · Trabajo Práctico · Modelo de Caja HTML &amp; CSS</p>
+    </footer>
+
+  </div><!-- /web-wrapper -->
+
+</div><!-- /ejercicio3 -->
+
+</body>
+</html>

@@ -1,0 +1,628 @@
+/* ============================================================
+   VARIABLES GLOBALES Y RESET
+============================================================ */
+:root {
+  --rojo:    #e63946;
+  --azul:    #1d3557;
+  --verde:   #2d6a4f;
+  --negro:   #1a1a2e;
+  --bg:      #f0ece2;
+  --carta1:  #ffc8dd;
+  --carta2:  #caffbf;
+  --carta3:  #a8dadc;
+  --acento:  #e63946;
+  --texto:   #1a1a2e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Syne', sans-serif;
+  background-color: var(--bg);
+  color: var(--texto);
+  margin: 0;
+  padding: 0;
+}
+
+/* ---- Clase utilitaria con las medidas OBLIGATORIAS ---- */
+.caja-modelo {
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+
+  border-radius: 10px 20px 30px 40px; /* TL TR BR BL */
+}
+
+/* ============================================================
+   PORTADA — HEADER / NAV / MAIN / FOOTER
+============================================================ */
+#portada {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER portada */
+#portada > header {
+  text-align: center;
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+  background: rgba(255,255,255,0.05);
+}
+
+#portada > header h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 2px;
+  margin: 0 0 8px 0;
+}
+
+#portada > header p {
+  color: #a8dadc;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* NAV portada */
+#portada > nav {
+  display: flex;
+  gap: 0;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+  background: rgba(255,255,255,0.03);
+}
+
+#portada > nav a {
+  display: inline-block;
+  text-decoration: none;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  background: #ffc8dd;
+
+  /* Medidas obligatorias en cada enlace-caja */
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+  transition: transform 0.2s, background 0.2s;
+}
+
+#portada > nav a:hover {
+  transform: translateY(-4px);
+  background: #caffbf;
+}
+
+/* MAIN portada */
+#portada > main {
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+  background: rgba(255,255,255,0.07);
+  color: #e0e0e0;
+  flex: 1;
+}
+
+#portada > main h2 {
+  color: #a8dadc;
+  font-size: 1.3rem;
+  margin-top: 0;
+}
+
+#portada > main p {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.85rem;
+  line-height: 1.8;
+}
+
+#portada > main .tabla-medidas {
+  border-collapse: collapse;
+  width: 100%;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.78rem;
+  margin-top: 16px;
+}
+
+#portada > main .tabla-medidas th {
+  background: #e63946;
+  color: #fff;
+  padding: 6px 10px;
+  text-align: left;
+}
+
+#portada > main .tabla-medidas td {
+  padding: 5px 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  color: #d0d0d0;
+}
+
+#portada > main .tabla-medidas tr:nth-child(even) td {
+  background: rgba(255,255,255,0.04);
+}
+
+/* FOOTER portada */
+#portada > footer {
+  text-align: center;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.8rem;
+  color: #a8dadc;
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+  background: rgba(255,255,255,0.04);
+}
+
+/* ============================================================
+   SEPARADOR DE SECCIÓN
+============================================================ */
+.section-title {
+  text-align: center;
+  font-family: 'Syne', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 60px 0 10px;
+  letter-spacing: 1px;
+  color: var(--negro);
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: var(--acento);
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.78rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* ============================================================
+   EJERCICIO 1 — TARJETAS
+============================================================ */
+#ejercicio1 {
+  background: #f7f3eb;
+  padding-bottom: 60px;
+}
+
+#ejercicio1 > section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#ejercicio1 > section > article {
+  min-width:  300px;
+  min-height: 150px;
+  max-width: 340px;
+
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+
+  transition: transform 0.25s;
+}
+
+#ejercicio1 > section > article:hover {
+  transform: translateY(-6px);
+}
+
+#ejercicio1 > section > article:nth-child(1) {
+  background-color: #ffc8dd;
+  color: #1a0010;
+}
+
+#ejercicio1 > section > article:nth-child(2) {
+  background-color: #caffbf;
+  color: #001a00;
+}
+
+#ejercicio1 > section > article:nth-child(3) {
+  background-color: #a8dadc;
+  color: #00101a;
+}
+
+#ejercicio1 article h3 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  margin: 0 0 10px 0;
+}
+
+#ejercicio1 article p {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.8rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+#ejercicio1 article span {
+  font-weight: 700;
+  text-decoration: underline wavy;
+  background: rgba(0,0,0,0.08);
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+
+/* ============================================================
+   EJERCICIO 2 — CAJA DE CONTENIDO
+============================================================ */
+#ejercicio2 {
+  background: #e9f5f5;
+  padding-bottom: 60px;
+}
+
+#ejercicio2 > main > section {
+  display: flex;
+  justify-content: center;
+}
+
+#ejercicio2 > main > section > article {
+  min-width:  300px;
+  min-height: 150px;
+  max-width: 700px;
+  width: 100%;
+
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+
+  background: #fff;
+  color: #1a1a2e;
+  box-shadow: 8px 8px 0 #a8dadc;
+}
+
+#ejercicio2 article h3 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.2rem;
+  margin: 0 0 14px 0;
+  border-bottom: 3px solid var(--acento);
+  padding-bottom: 6px;
+}
+
+#ejercicio2 article p {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.8rem;
+  line-height: 1.9;
+}
+
+#ejercicio2 article > div {
+  background: #f0ece2;
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+}
+
+#ejercicio2 article > div p {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #444;
+}
+
+/* ============================================================
+   EJERCICIO 3 — ESTRUCTURA WEB
+============================================================ */
+#ejercicio3 {
+  background: #f0ece2;
+  padding-bottom: 60px;
+}
+
+#ejercicio3 .web-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Header ej3 */
+#ejercicio3 .web-wrapper > header {
+  width: calc(100% - 80px);
+  min-height: 80px;
+  background-color: #1d3557;
+  color: #a8dadc;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+}
+
+#ejercicio3 .web-wrapper > header h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+/* Nav ej3 */
+#ejercicio3 .web-wrapper > nav {
+  width: calc(100% - 80px);
+  background-color: #e63946;
+  color: #fff;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+}
+
+#ejercicio3 .web-wrapper > nav a {
+  color: #fff;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.8rem;
+  text-decoration: none;
+  background: rgba(0,0,0,0.15);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+/* Main ej3 */
+#ejercicio3 .web-wrapper > main {
+  width: calc(100% - 80px);
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+}
+
+#ejercicio3 .web-wrapper > main > section {
+  display: flex;
+  gap: 0;
+  flex-wrap: wrap;
+}
+
+/* Article ej3 */
+#ejercicio3 .web-wrapper > main > section > article {
+  flex: 2;
+  min-width: 280px;
+  min-height: 200px;
+  background-color: #caffbf;
+  color: #001a00;
+
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+}
+
+#ejercicio3 article h3,
+#ejercicio3 aside h3 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1rem;
+  margin: 0 0 10px;
+}
+
+#ejercicio3 article p,
+#ejercicio3 aside p {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.78rem;
+  line-height: 1.8;
+}
+
+/* Aside ej3 */
+#ejercicio3 .web-wrapper > main > section > aside {
+  flex: 1;
+  min-width: 200px;
+  min-height: 200px;
+  background-color: #ffc8dd;
+  color: #1a0010;
+
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+}
+
+/* Footer ej3 */
+#ejercicio3 .web-wrapper > footer {
+  width: calc(100% - 80px);
+  min-height: 60px;
+  background-color: #1a1a2e;
+  color: #a8dadc;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+  border-radius: 10px 20px 30px 40px;
+}
+
+#ejercicio3 .web-wrapper > footer p {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+/* ============================================================
+   LEYENDA DE BORDES
+============================================================ */
+.leyenda {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 50px 40px;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.72rem;
+}
+
+.leyenda span {
+  background: #fff;
+  padding: 4px 10px;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.leyenda .l-top    { border-top:    3px solid red; }
+.leyenda .l-right  { border-right:  3px dotted blue; }
+.leyenda .l-bottom { border-bottom: 3px double green; }
+.leyenda .l-left   { border-left:   3px dashed black; }
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+@media (max-width: 600px) {
+  #portada > header h1 { font-size: 1.8rem; }
+  .section-title { font-size: 1.5rem; }
+  #portada > nav a { margin-right: 10px; margin-left: 10px; }
+}
